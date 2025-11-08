@@ -8,7 +8,7 @@ export const useTheme = () => {
   });
 
   useEffect(() => {
-    const root = document.documentElement;
+    const root = document.body;
 
     if (theme === 'dark') {
       root.classList.add('dark');
